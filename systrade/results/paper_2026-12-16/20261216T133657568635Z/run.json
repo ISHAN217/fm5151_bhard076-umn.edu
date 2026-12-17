@@ -1,0 +1,9 @@
+{
+  "symbol": "NVDA",
+  "interval": "minute",
+  "sessions": 1,
+  "started": "2026-12-16T13:36:57.723538+00:00",
+  "status": "completed",
+  "ended": "2026-12-16T21:00:40.043066+00:00",
+  "pending_order_ids": []
+}

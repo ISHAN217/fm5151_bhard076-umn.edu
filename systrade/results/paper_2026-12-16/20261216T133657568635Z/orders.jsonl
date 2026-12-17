@@ -1,0 +1,192 @@
+{"event": "submitted", "id": "ad60875d-8dd6-44ab-b954-1c753557fd5e", "symbol": "NVDA", "qty": 802, "timestamp": "2026-12-16T14:35:00+00:00"}
+{"event": "fill", "id": "ad60875d-8dd6-44ab-b954-1c753557fd5e", "symbol": "NVDA", "qty": 711.0, "price": 123.06, "timestamp": "2026-12-16T14:35:29.194633+00:00"}
+{"event": "fill", "id": "ad60875d-8dd6-44ab-b954-1c753557fd5e", "symbol": "NVDA", "qty": 83.0, "price": 122.9400007710843, "timestamp": "2026-12-16T14:35:46.100804+00:00"}
+{"event": "fill", "id": "ad60875d-8dd6-44ab-b954-1c753557fd5e", "symbol": "NVDA", "qty": 2.0, "price": 123.19988999999623, "timestamp": "2026-12-16T14:36:07.934533+00:00"}
+{"event": "fill", "id": "ad60875d-8dd6-44ab-b954-1c753557fd5e", "symbol": "NVDA", "qty": 2.0, "price": 123.13003300000128, "timestamp": "2026-12-16T14:36:27.512451+00:00"}
+{"event": "fill", "id": "ad60875d-8dd6-44ab-b954-1c753557fd5e", "symbol": "NVDA", "qty": 2.0, "price": 123.04004500000156, "timestamp": "2026-12-16T14:36:47.024075+00:00"}
+{"event": "fill", "id": "ad60875d-8dd6-44ab-b954-1c753557fd5e", "symbol": "NVDA", "qty": 1.0, "price": 122.87981500000751, "timestamp": "2026-12-16T14:36:53.754767+00:00"}
+{"event": "fill", "id": "ad60875d-8dd6-44ab-b954-1c753557fd5e", "symbol": "NVDA", "qty": 1.0, "price": 122.99969499999133, "timestamp": "2026-12-16T14:37:02.392480+00:00"}
+{"event": "filled", "id": "ad60875d-8dd6-44ab-b954-1c753557fd5e", "symbol": "NVDA", "timestamp": "2026-12-16T14:37:06.458986+00:00"}
+{"event": "submitted", "id": "2ca7028c-e38a-4d6c-ba81-bb1ecfcda61c", "symbol": "NVDA", "qty": -802.0, "timestamp": "2026-12-16T14:45:00+00:00"}
+{"event": "fill", "id": "2ca7028c-e38a-4d6c-ba81-bb1ecfcda61c", "symbol": "NVDA", "qty": -676.0, "price": 122.78803299999998, "timestamp": "2026-12-16T14:45:16.360429+00:00"}
+{"event": "fill", "id": "2ca7028c-e38a-4d6c-ba81-bb1ecfcda61c", "symbol": "NVDA", "qty": -125.0, "price": 122.85152346399997, "timestamp": "2026-12-16T14:45:21.930770+00:00"}
+{"event": "fill", "id": "2ca7028c-e38a-4d6c-ba81-bb1ecfcda61c", "symbol": "NVDA", "qty": -1.0, "price": 122.91022100001283, "timestamp": "2026-12-16T14:45:23.131190+00:00"}
+{"event": "filled", "id": "2ca7028c-e38a-4d6c-ba81-bb1ecfcda61c", "symbol": "NVDA", "timestamp": "2026-12-16T14:45:27.427939+00:00"}
+{"event": "submitted", "id": "57c16c7e-7c04-4439-a37d-b9a5b730ba43", "symbol": "NVDA", "qty": 810, "timestamp": "2026-12-16T14:59:00+00:00"}
+{"event": "fill", "id": "57c16c7e-7c04-4439-a37d-b9a5b730ba43", "symbol": "NVDA", "qty": 810.0, "price": 121.664654, "timestamp": "2026-12-16T14:59:12.951248+00:00"}
+{"event": "filled", "id": "57c16c7e-7c04-4439-a37d-b9a5b730ba43", "symbol": "NVDA", "timestamp": "2026-12-16T14:59:15.284258+00:00"}
+{"event": "submitted", "id": "7b7fb954-dd0a-467b-8a64-8c5cdbe8ef3e", "symbol": "NVDA", "qty": -810.0, "timestamp": "2026-12-16T15:03:00+00:00"}
+{"event": "fill", "id": "7b7fb954-dd0a-467b-8a64-8c5cdbe8ef3e", "symbol": "NVDA", "qty": -810.0, "price": 121.20649399999999, "timestamp": "2026-12-16T15:03:11.674735+00:00"}
+{"event": "filled", "id": "7b7fb954-dd0a-467b-8a64-8c5cdbe8ef3e", "symbol": "NVDA", "timestamp": "2026-12-16T15:03:15.353807+00:00"}
+{"event": "submitted", "id": "d570e445-a1b8-4c6d-81ad-7fd166716926", "symbol": "NVDA", "qty": 807, "timestamp": "2026-12-16T15:06:00+00:00"}
+{"event": "fill", "id": "d570e445-a1b8-4c6d-81ad-7fd166716926", "symbol": "NVDA", "qty": 807.0, "price": 121.75027300000002, "timestamp": "2026-12-16T15:06:12.942068+00:00"}
+{"event": "filled", "id": "d570e445-a1b8-4c6d-81ad-7fd166716926", "symbol": "NVDA", "timestamp": "2026-12-16T15:06:15.601271+00:00"}
+{"event": "submitted", "id": "b4fc04c0-6304-4117-b565-fe202852b56c", "symbol": "NVDA", "qty": -807.0, "timestamp": "2026-12-16T15:13:00+00:00"}
+{"event": "fill", "id": "b4fc04c0-6304-4117-b565-fe202852b56c", "symbol": "NVDA", "qty": -807.0, "price": 121.36999999999999, "timestamp": "2026-12-16T15:13:11.206032+00:00"}
+{"event": "filled", "id": "b4fc04c0-6304-4117-b565-fe202852b56c", "symbol": "NVDA", "timestamp": "2026-12-16T15:13:15.283333+00:00"}
+{"event": "submitted", "id": "42b5d720-3da7-4815-a1cc-14ba66efdacf", "symbol": "NVDA", "qty": 806, "timestamp": "2026-12-16T15:19:00+00:00"}
+{"event": "fill", "id": "42b5d720-3da7-4815-a1cc-14ba66efdacf", "symbol": "NVDA", "qty": 806.0, "price": 121.48, "timestamp": "2026-12-16T15:19:10.594458+00:00"}
+{"event": "filled", "id": "42b5d720-3da7-4815-a1cc-14ba66efdacf", "symbol": "NVDA", "timestamp": "2026-12-16T15:19:15.333026+00:00"}
+{"event": "submitted", "id": "54d07237-4d2b-4a72-bba1-eb7074c84288", "symbol": "NVDA", "qty": -806.0, "timestamp": "2026-12-16T15:28:00+00:00"}
+{"event": "fill", "id": "54d07237-4d2b-4a72-bba1-eb7074c84288", "symbol": "NVDA", "qty": -806.0, "price": 120.737481, "timestamp": "2026-12-16T15:28:12.876854+00:00"}
+{"event": "filled", "id": "54d07237-4d2b-4a72-bba1-eb7074c84288", "symbol": "NVDA", "timestamp": "2026-12-16T15:28:15.248579+00:00"}
+{"event": "submitted", "id": "dc7c1377-0592-44ac-a553-277e94e383c6", "symbol": "NVDA", "qty": 807, "timestamp": "2026-12-16T15:32:00+00:00"}
+{"event": "fill", "id": "dc7c1377-0592-44ac-a553-277e94e383c6", "symbol": "NVDA", "qty": 807.0, "price": 120.385279, "timestamp": "2026-12-16T15:32:12.298568+00:00"}
+{"event": "filled", "id": "dc7c1377-0592-44ac-a553-277e94e383c6", "symbol": "NVDA", "timestamp": "2026-12-16T15:32:15.547985+00:00"}
+{"event": "submitted", "id": "6985cad4-ba70-4876-b270-d8275d5f05a1", "symbol": "NVDA", "qty": -807.0, "timestamp": "2026-12-16T15:36:00+00:00"}
+{"event": "fill", "id": "6985cad4-ba70-4876-b270-d8275d5f05a1", "symbol": "NVDA", "qty": -807.0, "price": 119.945229, "timestamp": "2026-12-16T15:36:12.135801+00:00"}
+{"event": "filled", "id": "6985cad4-ba70-4876-b270-d8275d5f05a1", "symbol": "NVDA", "timestamp": "2026-12-16T15:36:15.383542+00:00"}
+{"event": "submitted", "id": "16d10a8a-0f3f-4a8d-a921-5b0638f1ffd2", "symbol": "NVDA", "qty": 807, "timestamp": "2026-12-16T15:38:00+00:00"}
+{"event": "fill", "id": "16d10a8a-0f3f-4a8d-a921-5b0638f1ffd2", "symbol": "NVDA", "qty": 807.0, "price": 119.85, "timestamp": "2026-12-16T15:38:10.553974+00:00"}
+{"event": "filled", "id": "16d10a8a-0f3f-4a8d-a921-5b0638f1ffd2", "symbol": "NVDA", "timestamp": "2026-12-16T15:38:15.354833+00:00"}
+{"event": "submitted", "id": "aa1da857-6304-4dc8-a8aa-baa1b4437ea1", "symbol": "NVDA", "qty": -807.0, "timestamp": "2026-12-16T15:43:00+00:00"}
+{"event": "fill", "id": "aa1da857-6304-4dc8-a8aa-baa1b4437ea1", "symbol": "NVDA", "qty": -807.0, "price": 119.95000000000002, "timestamp": "2026-12-16T15:43:10.739737+00:00"}
+{"event": "filled", "id": "aa1da857-6304-4dc8-a8aa-baa1b4437ea1", "symbol": "NVDA", "timestamp": "2026-12-16T15:43:15.390333+00:00"}
+{"event": "submitted", "id": "9e6385f6-e230-423a-baf8-17c93f3db341", "symbol": "NVDA", "qty": 808, "timestamp": "2026-12-16T15:47:00+00:00"}
+{"event": "fill", "id": "9e6385f6-e230-423a-baf8-17c93f3db341", "symbol": "NVDA", "qty": 808.0, "price": 120.037289, "timestamp": "2026-12-16T15:47:13.716094+00:00"}
+{"event": "filled", "id": "9e6385f6-e230-423a-baf8-17c93f3db341", "symbol": "NVDA", "timestamp": "2026-12-16T15:47:15.497754+00:00"}
+{"event": "submitted", "id": "1ebe9a9d-c546-4d42-b2c8-d5f6a9becfd3", "symbol": "NVDA", "qty": -808.0, "timestamp": "2026-12-16T15:56:00+00:00"}
+{"event": "fill", "id": "1ebe9a9d-c546-4d42-b2c8-d5f6a9becfd3", "symbol": "NVDA", "qty": -804.0, "price": 119.95577099999998, "timestamp": "2026-12-16T15:56:14.970761+00:00"}
+{"event": "fill", "id": "1ebe9a9d-c546-4d42-b2c8-d5f6a9becfd3", "symbol": "NVDA", "qty": -4.0, "price": 119.92991500000062, "timestamp": "2026-12-16T15:56:15.317063+00:00"}
+{"event": "filled", "id": "1ebe9a9d-c546-4d42-b2c8-d5f6a9becfd3", "symbol": "NVDA", "timestamp": "2026-12-16T15:56:20.384844+00:00"}
+{"event": "submitted", "id": "e76fc1bd-3146-40fd-9c42-6a60cfca0808", "symbol": "NVDA", "qty": 818, "timestamp": "2026-12-16T16:13:00+00:00"}
+{"event": "fill", "id": "e76fc1bd-3146-40fd-9c42-6a60cfca0808", "symbol": "NVDA", "qty": 818.0, "price": 118.42, "timestamp": "2026-12-16T16:13:11.227451+00:00"}
+{"event": "filled", "id": "e76fc1bd-3146-40fd-9c42-6a60cfca0808", "symbol": "NVDA", "timestamp": "2026-12-16T16:13:15.317381+00:00"}
+{"event": "submitted", "id": "52167ae9-3a00-48c0-aa84-76aa8e80ab06", "symbol": "NVDA", "qty": -818.0, "timestamp": "2026-12-16T16:23:00+00:00"}
+{"event": "fill", "id": "52167ae9-3a00-48c0-aa84-76aa8e80ab06", "symbol": "NVDA", "qty": -818.0, "price": 119.06, "timestamp": "2026-12-16T16:23:10.760443+00:00"}
+{"event": "filled", "id": "52167ae9-3a00-48c0-aa84-76aa8e80ab06", "symbol": "NVDA", "timestamp": "2026-12-16T16:23:15.486219+00:00"}
+{"event": "submitted", "id": "d58f3f3a-ef6d-4338-ab12-e278ff1f5c0c", "symbol": "NVDA", "qty": 821, "timestamp": "2026-12-16T16:28:00+00:00"}
+{"event": "fill", "id": "d58f3f3a-ef6d-4338-ab12-e278ff1f5c0c", "symbol": "NVDA", "qty": 821.0, "price": 118.62, "timestamp": "2026-12-16T16:28:10.536573+00:00"}
+{"event": "filled", "id": "d58f3f3a-ef6d-4338-ab12-e278ff1f5c0c", "symbol": "NVDA", "timestamp": "2026-12-16T16:28:15.524331+00:00"}
+{"event": "submitted", "id": "9079f533-48a9-4bb8-b52d-c9cb90c83d61", "symbol": "NVDA", "qty": -821.0, "timestamp": "2026-12-16T16:34:00+00:00"}
+{"event": "fill", "id": "9079f533-48a9-4bb8-b52d-c9cb90c83d61", "symbol": "NVDA", "qty": -819.0, "price": 118.651246, "timestamp": "2026-12-16T16:34:15.063572+00:00"}
+{"event": "fill", "id": "9079f533-48a9-4bb8-b52d-c9cb90c83d61", "symbol": "NVDA", "qty": -2.0, "price": 118.66971850000118, "timestamp": "2026-12-16T16:34:16.835597+00:00"}
+{"event": "filled", "id": "9079f533-48a9-4bb8-b52d-c9cb90c83d61", "symbol": "NVDA", "timestamp": "2026-12-16T16:34:20.547150+00:00"}
+{"event": "submitted", "id": "603740fa-bc35-43e0-9056-39030078e4d6", "symbol": "NVDA", "qty": 820, "timestamp": "2026-12-16T16:41:00+00:00"}
+{"event": "fill", "id": "603740fa-bc35-43e0-9056-39030078e4d6", "symbol": "NVDA", "qty": 820.0, "price": 118.79, "timestamp": "2026-12-16T16:41:11.527912+00:00"}
+{"event": "filled", "id": "603740fa-bc35-43e0-9056-39030078e4d6", "symbol": "NVDA", "timestamp": "2026-12-16T16:41:15.306844+00:00"}
+{"event": "submitted", "id": "236d74af-3e74-460d-ae7e-648a90e8a926", "symbol": "NVDA", "qty": -820.0, "timestamp": "2026-12-16T16:49:00+00:00"}
+{"event": "fill", "id": "236d74af-3e74-460d-ae7e-648a90e8a926", "symbol": "NVDA", "qty": -820.0, "price": 119.49000000000001, "timestamp": "2026-12-16T16:49:11.299005+00:00"}
+{"event": "filled", "id": "236d74af-3e74-460d-ae7e-648a90e8a926", "symbol": "NVDA", "timestamp": "2026-12-16T16:49:15.266481+00:00"}
+{"event": "submitted", "id": "9a607cd1-c0f2-4e0c-ad22-dcdddf940882", "symbol": "NVDA", "qty": 821, "timestamp": "2026-12-16T16:53:00+00:00"}
+{"event": "fill", "id": "9a607cd1-c0f2-4e0c-ad22-dcdddf940882", "symbol": "NVDA", "qty": 821.0, "price": 119.51, "timestamp": "2026-12-16T16:53:11.033518+00:00"}
+{"event": "filled", "id": "9a607cd1-c0f2-4e0c-ad22-dcdddf940882", "symbol": "NVDA", "timestamp": "2026-12-16T16:53:15.236722+00:00"}
+{"event": "submitted", "id": "95fc4c3d-15e8-4a98-bddd-3a94c0239201", "symbol": "NVDA", "qty": -821.0, "timestamp": "2026-12-16T16:56:00+00:00"}
+{"event": "fill", "id": "95fc4c3d-15e8-4a98-bddd-3a94c0239201", "symbol": "NVDA", "qty": -821.0, "price": 119.19000000000001, "timestamp": "2026-12-16T16:56:10.708366+00:00"}
+{"event": "filled", "id": "95fc4c3d-15e8-4a98-bddd-3a94c0239201", "symbol": "NVDA", "timestamp": "2026-12-16T16:56:15.279942+00:00"}
+{"event": "submitted", "id": "95ebb011-732b-4f7c-9182-8108d4e2c94c", "symbol": "NVDA", "qty": 819, "timestamp": "2026-12-16T16:58:00+00:00"}
+{"event": "fill", "id": "95ebb011-732b-4f7c-9182-8108d4e2c94c", "symbol": "NVDA", "qty": 819.0, "price": 119.5, "timestamp": "2026-12-16T16:58:10.593341+00:00"}
+{"event": "filled", "id": "95ebb011-732b-4f7c-9182-8108d4e2c94c", "symbol": "NVDA", "timestamp": "2026-12-16T16:58:15.293410+00:00"}
+{"event": "submitted", "id": "1e29b09c-1ac2-4a33-a105-54fe2c6ff873", "symbol": "NVDA", "qty": -819.0, "timestamp": "2026-12-16T17:10:00+00:00"}
+{"event": "fill", "id": "1e29b09c-1ac2-4a33-a105-54fe2c6ff873", "symbol": "NVDA", "qty": -819.0, "price": 119.84, "timestamp": "2026-12-16T17:10:11.020710+00:00"}
+{"event": "filled", "id": "1e29b09c-1ac2-4a33-a105-54fe2c6ff873", "symbol": "NVDA", "timestamp": "2026-12-16T17:10:15.868140+00:00"}
+{"event": "submitted", "id": "b0eb1b5b-f1f7-4116-bec2-34104e4ba0eb", "symbol": "NVDA", "qty": 817, "timestamp": "2026-12-16T17:18:00+00:00"}
+{"event": "fill", "id": "b0eb1b5b-f1f7-4116-bec2-34104e4ba0eb", "symbol": "NVDA", "qty": 817.0, "price": 119.96129699999999, "timestamp": "2026-12-16T17:18:11.820699+00:00"}
+{"event": "filled", "id": "b0eb1b5b-f1f7-4116-bec2-34104e4ba0eb", "symbol": "NVDA", "timestamp": "2026-12-16T17:18:15.346028+00:00"}
+{"event": "submitted", "id": "a5125b09-a65d-4a01-92f6-86b4b2d2420a", "symbol": "NVDA", "qty": -817.0, "timestamp": "2026-12-16T17:22:00+00:00"}
+{"event": "fill", "id": "a5125b09-a65d-4a01-92f6-86b4b2d2420a", "symbol": "NVDA", "qty": -817.0, "price": 119.813244, "timestamp": "2026-12-16T17:22:11.778237+00:00"}
+{"event": "filled", "id": "a5125b09-a65d-4a01-92f6-86b4b2d2420a", "symbol": "NVDA", "timestamp": "2026-12-16T17:22:15.346416+00:00"}
+{"event": "submitted", "id": "bf760aa3-954d-4b9c-a587-a48ad025c34a", "symbol": "NVDA", "qty": 817, "timestamp": "2026-12-16T17:27:00+00:00"}
+{"event": "fill", "id": "bf760aa3-954d-4b9c-a587-a48ad025c34a", "symbol": "NVDA", "qty": 817.0, "price": 119.847785, "timestamp": "2026-12-16T17:27:12.442912+00:00"}
+{"event": "filled", "id": "bf760aa3-954d-4b9c-a587-a48ad025c34a", "symbol": "NVDA", "timestamp": "2026-12-16T17:27:15.251092+00:00"}
+{"event": "submitted", "id": "51ba9f29-486f-4aca-b4ab-cd23606d7a6a", "symbol": "NVDA", "qty": -817.0, "timestamp": "2026-12-16T17:29:00+00:00"}
+{"event": "fill", "id": "51ba9f29-486f-4aca-b4ab-cd23606d7a6a", "symbol": "NVDA", "qty": -817.0, "price": 119.660355, "timestamp": "2026-12-16T17:29:14.966130+00:00"}
+{"event": "filled", "id": "51ba9f29-486f-4aca-b4ab-cd23606d7a6a", "symbol": "NVDA", "timestamp": "2026-12-16T17:29:15.267130+00:00"}
+{"event": "submitted", "id": "4fdd1ee9-a467-473e-9287-9d4814aef76c", "symbol": "NVDA", "qty": 817, "timestamp": "2026-12-16T17:32:00+00:00"}
+{"event": "fill", "id": "4fdd1ee9-a467-473e-9287-9d4814aef76c", "symbol": "NVDA", "qty": 817.0, "price": 119.77, "timestamp": "2026-12-16T17:32:12.968694+00:00"}
+{"event": "filled", "id": "4fdd1ee9-a467-473e-9287-9d4814aef76c", "symbol": "NVDA", "timestamp": "2026-12-16T17:32:15.323880+00:00"}
+{"event": "submitted", "id": "e04d7fb8-bbfc-46b3-aa34-c6bc04d71324", "symbol": "NVDA", "qty": -817.0, "timestamp": "2026-12-16T17:35:00+00:00"}
+{"event": "fill", "id": "e04d7fb8-bbfc-46b3-aa34-c6bc04d71324", "symbol": "NVDA", "qty": -384.0, "price": 119.88, "timestamp": "2026-12-16T17:35:10.452069+00:00"}
+{"event": "fill", "id": "e04d7fb8-bbfc-46b3-aa34-c6bc04d71324", "symbol": "NVDA", "qty": -433.0, "price": 119.85999953810622, "timestamp": "2026-12-16T17:35:13.153228+00:00"}
+{"event": "filled", "id": "e04d7fb8-bbfc-46b3-aa34-c6bc04d71324", "symbol": "NVDA", "timestamp": "2026-12-16T17:35:15.799006+00:00"}
+{"event": "submitted", "id": "e16278f6-d97e-454b-8f33-fd13df6677cd", "symbol": "NVDA", "qty": 816, "timestamp": "2026-12-16T17:38:00+00:00"}
+{"event": "fill", "id": "e16278f6-d97e-454b-8f33-fd13df6677cd", "symbol": "NVDA", "qty": 816.0, "price": 119.938163, "timestamp": "2026-12-16T17:38:14.801236+00:00"}
+{"event": "filled", "id": "e16278f6-d97e-454b-8f33-fd13df6677cd", "symbol": "NVDA", "timestamp": "2026-12-16T17:38:15.270440+00:00"}
+{"event": "submitted", "id": "21131b79-dfc3-49ba-9a4f-a8fcf7676860", "symbol": "NVDA", "qty": -816.0, "timestamp": "2026-12-16T17:50:00+00:00"}
+{"event": "fill", "id": "21131b79-dfc3-49ba-9a4f-a8fcf7676860", "symbol": "NVDA", "qty": -816.0, "price": 120.26, "timestamp": "2026-12-16T17:50:12.761941+00:00"}
+{"event": "filled", "id": "21131b79-dfc3-49ba-9a4f-a8fcf7676860", "symbol": "NVDA", "timestamp": "2026-12-16T17:50:15.645113+00:00"}
+{"event": "submitted", "id": "afe77a76-959f-4301-966e-04d022c36688", "symbol": "NVDA", "qty": 817, "timestamp": "2026-12-16T17:54:00+00:00"}
+{"event": "fill", "id": "afe77a76-959f-4301-966e-04d022c36688", "symbol": "NVDA", "qty": 817.0, "price": 120.049204, "timestamp": "2026-12-16T17:54:11.102248+00:00"}
+{"event": "filled", "id": "afe77a76-959f-4301-966e-04d022c36688", "symbol": "NVDA", "timestamp": "2026-12-16T17:54:15.268257+00:00"}
+{"event": "submitted", "id": "c4688270-6b51-4e74-aae6-0679f946b94b", "symbol": "NVDA", "qty": -817.0, "timestamp": "2026-12-16T18:00:00+00:00"}
+{"event": "fill", "id": "c4688270-6b51-4e74-aae6-0679f946b94b", "symbol": "NVDA", "qty": -817.0, "price": 119.950967, "timestamp": "2026-12-16T18:00:14.904788+00:00"}
+{"event": "filled", "id": "c4688270-6b51-4e74-aae6-0679f946b94b", "symbol": "NVDA", "timestamp": "2026-12-16T18:00:15.964511+00:00"}
+{"event": "submitted", "id": "1cb7aa3e-a1c7-456f-981f-a2bdb7dbd8ca", "symbol": "NVDA", "qty": 817, "timestamp": "2026-12-16T18:07:00+00:00"}
+{"event": "fill", "id": "1cb7aa3e-a1c7-456f-981f-a2bdb7dbd8ca", "symbol": "NVDA", "qty": 817.0, "price": 120.02, "timestamp": "2026-12-16T18:07:11.277098+00:00"}
+{"event": "filled", "id": "1cb7aa3e-a1c7-456f-981f-a2bdb7dbd8ca", "symbol": "NVDA", "timestamp": "2026-12-16T18:07:15.335156+00:00"}
+{"event": "submitted", "id": "b6a874b1-a6e8-4981-bf72-7655fc6b6f22", "symbol": "NVDA", "qty": -817.0, "timestamp": "2026-12-16T18:09:00+00:00"}
+{"event": "fill", "id": "b6a874b1-a6e8-4981-bf72-7655fc6b6f22", "symbol": "NVDA", "qty": -817.0, "price": 119.91, "timestamp": "2026-12-16T18:09:10.902872+00:00"}
+{"event": "filled", "id": "b6a874b1-a6e8-4981-bf72-7655fc6b6f22", "symbol": "NVDA", "timestamp": "2026-12-16T18:09:15.268415+00:00"}
+{"event": "submitted", "id": "e0eb02b9-297c-4e5d-bbe9-cc38ce86f37a", "symbol": "NVDA", "qty": 815, "timestamp": "2026-12-16T18:11:00+00:00"}
+{"event": "fill", "id": "e0eb02b9-297c-4e5d-bbe9-cc38ce86f37a", "symbol": "NVDA", "qty": 815.0, "price": 120.104515, "timestamp": "2026-12-16T18:11:13.414786+00:00"}
+{"event": "filled", "id": "e0eb02b9-297c-4e5d-bbe9-cc38ce86f37a", "symbol": "NVDA", "timestamp": "2026-12-16T18:11:15.373694+00:00"}
+{"event": "submitted", "id": "a9b58ed6-72e0-4409-83c4-c2f796a32046", "symbol": "NVDA", "qty": -815.0, "timestamp": "2026-12-16T18:17:00+00:00"}
+{"event": "fill", "id": "a9b58ed6-72e0-4409-83c4-c2f796a32046", "symbol": "NVDA", "qty": -815.0, "price": 120.149509, "timestamp": "2026-12-16T18:17:11.937791+00:00"}
+{"event": "filled", "id": "a9b58ed6-72e0-4409-83c4-c2f796a32046", "symbol": "NVDA", "timestamp": "2026-12-16T18:17:15.280625+00:00"}
+{"event": "submitted", "id": "fc5988cb-a321-4dea-b761-088ea465ff50", "symbol": "NVDA", "qty": 814, "timestamp": "2026-12-16T18:24:00+00:00"}
+{"event": "fill", "id": "fc5988cb-a321-4dea-b761-088ea465ff50", "symbol": "NVDA", "qty": 814.0, "price": 120.32769, "timestamp": "2026-12-16T18:24:13.066169+00:00"}
+{"event": "filled", "id": "fc5988cb-a321-4dea-b761-088ea465ff50", "symbol": "NVDA", "timestamp": "2026-12-16T18:24:15.365434+00:00"}
+{"event": "submitted", "id": "212ce7a5-4692-47c8-816d-20baecb8b9ec", "symbol": "NVDA", "qty": -814.0, "timestamp": "2026-12-16T18:26:00+00:00"}
+{"event": "fill", "id": "212ce7a5-4692-47c8-816d-20baecb8b9ec", "symbol": "NVDA", "qty": -814.0, "price": 120.277764, "timestamp": "2026-12-16T18:26:12.791340+00:00"}
+{"event": "filled", "id": "212ce7a5-4692-47c8-816d-20baecb8b9ec", "symbol": "NVDA", "timestamp": "2026-12-16T18:26:15.278230+00:00"}
+{"event": "submitted", "id": "89a5e6ae-5ab6-4221-a91a-4963937c4348", "symbol": "NVDA", "qty": 814, "timestamp": "2026-12-16T18:30:00+00:00"}
+{"event": "fill", "id": "89a5e6ae-5ab6-4221-a91a-4963937c4348", "symbol": "NVDA", "qty": 814.0, "price": 120.37, "timestamp": "2026-12-16T18:30:11.251487+00:00"}
+{"event": "filled", "id": "89a5e6ae-5ab6-4221-a91a-4963937c4348", "symbol": "NVDA", "timestamp": "2026-12-16T18:30:16.555493+00:00"}
+{"event": "submitted", "id": "67f0f01e-c1bb-4ad0-994a-b306598b1b7a", "symbol": "NVDA", "qty": -814.0, "timestamp": "2026-12-16T18:53:00+00:00"}
+{"event": "fill", "id": "67f0f01e-c1bb-4ad0-994a-b306598b1b7a", "symbol": "NVDA", "qty": -814.0, "price": 122.33, "timestamp": "2026-12-16T18:53:10.918191+00:00"}
+{"event": "filled", "id": "67f0f01e-c1bb-4ad0-994a-b306598b1b7a", "symbol": "NVDA", "timestamp": "2026-12-16T18:53:15.322747+00:00"}
+{"event": "submitted", "id": "95c7dc75-50d5-4e7a-b858-19fd57bedca5", "symbol": "NVDA", "qty": 814, "timestamp": "2026-12-16T18:59:00+00:00"}
+{"event": "fill", "id": "95c7dc75-50d5-4e7a-b858-19fd57bedca5", "symbol": "NVDA", "qty": 814.0, "price": 122.5, "timestamp": "2026-12-16T18:59:10.548766+00:00"}
+{"event": "filled", "id": "95c7dc75-50d5-4e7a-b858-19fd57bedca5", "symbol": "NVDA", "timestamp": "2026-12-16T18:59:15.328579+00:00"}
+{"event": "submitted", "id": "3d7b3476-b328-4d88-a092-15ff1aa8e0dd", "symbol": "NVDA", "qty": -814.0, "timestamp": "2026-12-16T19:02:00+00:00"}
+{"event": "fill", "id": "3d7b3476-b328-4d88-a092-15ff1aa8e0dd", "symbol": "NVDA", "qty": -814.0, "price": 121.96344, "timestamp": "2026-12-16T19:02:11.318516+00:00"}
+{"event": "filled", "id": "3d7b3476-b328-4d88-a092-15ff1aa8e0dd", "symbol": "NVDA", "timestamp": "2026-12-16T19:02:15.244712+00:00"}
+{"event": "submitted", "id": "cd85f561-fc53-4759-8bc9-56e4f247ce65", "symbol": "NVDA", "qty": 813, "timestamp": "2026-12-16T19:08:00+00:00"}
+{"event": "fill", "id": "cd85f561-fc53-4759-8bc9-56e4f247ce65", "symbol": "NVDA", "qty": 813.0, "price": 121.92, "timestamp": "2026-12-16T19:08:11.323625+00:00"}
+{"event": "filled", "id": "cd85f561-fc53-4759-8bc9-56e4f247ce65", "symbol": "NVDA", "timestamp": "2026-12-16T19:08:15.303434+00:00"}
+{"event": "submitted", "id": "f1e5c3bf-900c-47c7-96cc-6d70d4a0fc8d", "symbol": "NVDA", "qty": -813.0, "timestamp": "2026-12-16T19:15:00+00:00"}
+{"event": "fill", "id": "f1e5c3bf-900c-47c7-96cc-6d70d4a0fc8d", "symbol": "NVDA", "qty": -813.0, "price": 122.08, "timestamp": "2026-12-16T19:15:12.410529+00:00"}
+{"event": "filled", "id": "f1e5c3bf-900c-47c7-96cc-6d70d4a0fc8d", "symbol": "NVDA", "timestamp": "2026-12-16T19:15:16.480737+00:00"}
+{"event": "submitted", "id": "e6f4d2b0-efc0-446f-ab61-4330cbc71243", "symbol": "NVDA", "qty": 814, "timestamp": "2026-12-16T19:24:00+00:00"}
+{"event": "fill", "id": "e6f4d2b0-efc0-446f-ab61-4330cbc71243", "symbol": "NVDA", "qty": 814.0, "price": 121.89045400000002, "timestamp": "2026-12-16T19:24:14.698328+00:00"}
+{"event": "filled", "id": "e6f4d2b0-efc0-446f-ab61-4330cbc71243", "symbol": "NVDA", "timestamp": "2026-12-16T19:24:15.250687+00:00"}
+{"event": "submitted", "id": "b10f9c14-f315-43d8-9e61-3cb465745cb3", "symbol": "NVDA", "qty": -814.0, "timestamp": "2026-12-16T19:37:00+00:00"}
+{"event": "fill", "id": "b10f9c14-f315-43d8-9e61-3cb465745cb3", "symbol": "NVDA", "qty": -814.0, "price": 122.3, "timestamp": "2026-12-16T19:37:11.307825+00:00"}
+{"event": "filled", "id": "b10f9c14-f315-43d8-9e61-3cb465745cb3", "symbol": "NVDA", "timestamp": "2026-12-16T19:37:15.319557+00:00"}
+{"event": "submitted", "id": "ac2e42c6-3e32-4fe5-8f1e-cb68afa7c53f", "symbol": "NVDA", "qty": 813, "timestamp": "2026-12-16T19:47:00+00:00"}
+{"event": "fill", "id": "ac2e42c6-3e32-4fe5-8f1e-cb68afa7c53f", "symbol": "NVDA", "qty": 813.0, "price": 122.39000000000001, "timestamp": "2026-12-16T19:47:11.147327+00:00"}
+{"event": "filled", "id": "ac2e42c6-3e32-4fe5-8f1e-cb68afa7c53f", "symbol": "NVDA", "timestamp": "2026-12-16T19:47:15.321228+00:00"}
+{"event": "submitted", "id": "d8e2c628-6704-44cd-9044-47f0ca0bcae4", "symbol": "NVDA", "qty": -813.0, "timestamp": "2026-12-16T19:54:00+00:00"}
+{"event": "fill", "id": "d8e2c628-6704-44cd-9044-47f0ca0bcae4", "symbol": "NVDA", "qty": -813.0, "price": 122.788253, "timestamp": "2026-12-16T19:54:11.522900+00:00"}
+{"event": "filled", "id": "d8e2c628-6704-44cd-9044-47f0ca0bcae4", "symbol": "NVDA", "timestamp": "2026-12-16T19:54:15.262460+00:00"}
+{"event": "submitted", "id": "b4532ac4-2079-4db1-b20d-1eb3cfaaa99c", "symbol": "NVDA", "qty": 813, "timestamp": "2026-12-16T19:58:00+00:00"}
+{"event": "fill", "id": "b4532ac4-2079-4db1-b20d-1eb3cfaaa99c", "symbol": "NVDA", "qty": 813.0, "price": 122.86999999999999, "timestamp": "2026-12-16T19:58:10.861900+00:00"}
+{"event": "filled", "id": "b4532ac4-2079-4db1-b20d-1eb3cfaaa99c", "symbol": "NVDA", "timestamp": "2026-12-16T19:58:15.249066+00:00"}
+{"event": "submitted", "id": "53094c17-b58a-49dd-9184-6444ee157497", "symbol": "NVDA", "qty": -813.0, "timestamp": "2026-12-16T20:09:00+00:00"}
+{"event": "fill", "id": "53094c17-b58a-49dd-9184-6444ee157497", "symbol": "NVDA", "qty": -813.0, "price": 123.049483, "timestamp": "2026-12-16T20:09:13.063772+00:00"}
+{"event": "filled", "id": "53094c17-b58a-49dd-9184-6444ee157497", "symbol": "NVDA", "timestamp": "2026-12-16T20:09:15.289918+00:00"}
+{"event": "submitted", "id": "abe6ac19-e368-4cd8-b9f8-1130d44ef6dc", "symbol": "NVDA", "qty": 813, "timestamp": "2026-12-16T20:17:00+00:00"}
+{"event": "fill", "id": "abe6ac19-e368-4cd8-b9f8-1130d44ef6dc", "symbol": "NVDA", "qty": 813.0, "price": 123.07778599999999, "timestamp": "2026-12-16T20:17:13.905242+00:00"}
+{"event": "filled", "id": "abe6ac19-e368-4cd8-b9f8-1130d44ef6dc", "symbol": "NVDA", "timestamp": "2026-12-16T20:17:15.310052+00:00"}
+{"event": "submitted", "id": "2d3b7802-f580-4e15-8991-9e6c2afda8ee", "symbol": "NVDA", "qty": -813.0, "timestamp": "2026-12-16T20:32:00+00:00"}
+{"event": "fill", "id": "2d3b7802-f580-4e15-8991-9e6c2afda8ee", "symbol": "NVDA", "qty": -813.0, "price": 123.227552, "timestamp": "2026-12-16T20:32:12.751208+00:00"}
+{"event": "filled", "id": "2d3b7802-f580-4e15-8991-9e6c2afda8ee", "symbol": "NVDA", "timestamp": "2026-12-16T20:32:15.311111+00:00"}
+{"event": "submitted", "id": "7a7a54c0-4326-4501-aae9-d0f41a5d47f8", "symbol": "NVDA", "qty": 812, "timestamp": "2026-12-16T20:35:00+00:00"}
+{"event": "fill", "id": "7a7a54c0-4326-4501-aae9-d0f41a5d47f8", "symbol": "NVDA", "qty": 812.0, "price": 123.325062, "timestamp": "2026-12-16T20:35:11.667573+00:00"}
+{"event": "filled", "id": "7a7a54c0-4326-4501-aae9-d0f41a5d47f8", "symbol": "NVDA", "timestamp": "2026-12-16T20:35:15.951318+00:00"}
+{"event": "submitted", "id": "79472aaa-23a6-4c45-8005-aa619afe6a12", "symbol": "NVDA", "qty": -812.0, "timestamp": "2026-12-16T20:41:00+00:00"}
+{"event": "fill", "id": "79472aaa-23a6-4c45-8005-aa619afe6a12", "symbol": "NVDA", "qty": -812.0, "price": 123.44, "timestamp": "2026-12-16T20:41:11.868831+00:00"}
+{"event": "filled", "id": "79472aaa-23a6-4c45-8005-aa619afe6a12", "symbol": "NVDA", "timestamp": "2026-12-16T20:41:15.269816+00:00"}
+{"event": "submitted", "id": "a7848799-08b1-4b31-93a5-422ecb3ee90e", "symbol": "NVDA", "qty": 812, "timestamp": "2026-12-16T20:43:00+00:00"}
+{"event": "fill", "id": "a7848799-08b1-4b31-93a5-422ecb3ee90e", "symbol": "NVDA", "qty": 812.0, "price": 123.49335, "timestamp": "2026-12-16T20:43:12.811630+00:00"}
+{"event": "filled", "id": "a7848799-08b1-4b31-93a5-422ecb3ee90e", "symbol": "NVDA", "timestamp": "2026-12-16T20:43:15.374746+00:00"}
+{"event": "submitted", "id": "42e3a904-0c29-445a-bc15-bf07684482e4", "symbol": "NVDA", "qty": -812.0, "timestamp": "2026-12-16T20:45:00+00:00"}
+{"event": "fill", "id": "42e3a904-0c29-445a-bc15-bf07684482e4", "symbol": "NVDA", "qty": -733.0, "price": 123.27000000000001, "timestamp": "2026-12-16T20:45:14.219488+00:00"}
+{"event": "fill", "id": "42e3a904-0c29-445a-bc15-bf07684482e4", "symbol": "NVDA", "qty": -79.0, "price": 123.2827864303797, "timestamp": "2026-12-16T20:45:17.170650+00:00"}
+{"event": "filled", "id": "42e3a904-0c29-445a-bc15-bf07684482e4", "symbol": "NVDA", "timestamp": "2026-12-16T20:45:21.040776+00:00"}
+{"event": "submitted", "id": "dc62cf0d-bebb-4022-a2b0-680d5ba98b73", "symbol": "NVDA", "qty": 811, "timestamp": "2026-12-16T20:49:00+00:00"}
+{"event": "fill", "id": "dc62cf0d-bebb-4022-a2b0-680d5ba98b73", "symbol": "NVDA", "qty": 811.0, "price": 123.344082, "timestamp": "2026-12-16T20:49:13.358468+00:00"}
+{"event": "filled", "id": "dc62cf0d-bebb-4022-a2b0-680d5ba98b73", "symbol": "NVDA", "timestamp": "2026-12-16T20:49:15.384269+00:00"}
+{"event": "submitted", "id": "ab07e4fd-0479-4343-b260-b0a7f5851917", "symbol": "NVDA", "qty": -811.0, "timestamp": "2026-12-16T20:59:00+00:00"}
+{"event": "fill", "id": "ab07e4fd-0479-4343-b260-b0a7f5851917", "symbol": "NVDA", "qty": -811.0, "price": 123.35311999999999, "timestamp": "2026-12-16T20:59:14.463865+00:00"}
+{"event": "filled", "id": "ab07e4fd-0479-4343-b260-b0a7f5851917", "symbol": "NVDA", "timestamp": "2026-12-16T20:59:15.364779+00:00"}
